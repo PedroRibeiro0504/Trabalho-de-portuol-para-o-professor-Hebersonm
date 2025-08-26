@@ -1,0 +1,16 @@
+h1 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 48px;     
+    color: white;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.imagem{
+    text-align: center;
+    height: auto;
+
+}
+body{
+    background-color: black;
+}
